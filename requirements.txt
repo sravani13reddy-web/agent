@@ -1,0 +1,7 @@
+flask
+python-dotenv
+pypdf
+pandas
+chromadb
+sentence-transformers
+google-genai
